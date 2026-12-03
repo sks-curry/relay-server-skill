@@ -1,0 +1,5 @@
+name: "rustdesk-relay-server"
+title: "RustDesk Relay Server"
+description: "Deploy and configure a self-hosted RustDesk relay server (hbbs and hbbr) on a VPS, including custom ports, key handling and connection troubleshooting."
+category: "Work and knowledge"
+include_in_prompt: false
